@@ -1,0 +1,21 @@
+<!-- @dsCard group="4 Home and fun" height=218 -->
+<!doctype html><html data-theme="terminal"><head><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="../../tokens.css"><link rel="stylesheet" href="../bundle.css"><meta charset="utf-8"><title>Player</title></head><body><div style="padding:22px 16px 16px"><div style="max-width:360px"><div class="mo-player"><canvas class="mo-viz" aria-hidden="true"></canvas><div class="mo-track"><b data-t="name">siljan.mod</b><span data-t="time">00:00</span></div><div class="mo-btns"><button class="mo-btn" type="button" data-b="prev">prev</button><button class="mo-btn" type="button" data-b="play">play</button><button class="mo-btn" type="button" data-b="next">next</button></div><div class="mo-note">Chiptune synthesized live in your browser.</div></div></div></div><script>
+(function(){
+  const root=document.querySelector(".mo-player"),q=s=>root.querySelector(s),viz=q("canvas"),vx=viz.getContext("2d"),rm=matchMedia("(prefers-reduced-motion: reduce)");
+  const col=n=>getComputedStyle(document.documentElement).getPropertyValue("--"+n).trim(),N=n=>440*Math.pow(2,(n-69)/12);
+  const tracks=[{name:"siljan.mod",bpm:132,lead:[69,72,76,72,74,77,81,77,72,76,79,76,71,74,79,74],bass:[45,45,41,41,48,48,43,43]},{name:"vasaloppet.xm",bpm:150,lead:[64,67,71,74,72,71,67,69,64,67,71,76,74,72,71,0],bass:[40,40,43,43,45,45,38,38]},{name:"x79_idle.it",bpm:108,lead:[62,0,65,69,0,67,65,64,62,0,65,69,72,0,69,67],bass:[38,38,41,41,36,36,43,43]}];
+  let ctx,an,master,ti=0,on=false,timer,step=0,start=0,next=0;const buf=new Uint8Array(64);
+  function note(f,t,d,type,v){const o=ctx.createOscillator(),g=ctx.createGain();o.type=type;o.frequency.value=f;g.gain.setValueAtTime(v,t);g.gain.exponentialRampToValueAtTime(.001,t+d);o.connect(g);g.connect(master);o.start(t);o.stop(t+d+.02)}
+  function sched(){const tr=tracks[ti],sp=60/tr.bpm/2;while(next<ctx.currentTime+.15){const l=tr.lead[step%16];if(l)note(N(l),next,sp*.9,"square",.5);if(step%2===0)note(N(tr.bass[(step/2|0)%8]),next,sp*1.8,"triangle",.9);if(step%4===2)note(2000,next,.03,"square",.15);next+=sp;step++}
+    const s=ctx.currentTime-start;q("[data-t=time]").textContent=String(s/60|0).padStart(2,"0")+":"+String(s%60|0).padStart(2,"0")}
+  function play(){if(!ctx){ctx=new AudioContext();master=ctx.createGain();master.gain.value=.18;an=ctx.createAnalyser();an.fftSize=128;master.connect(an);an.connect(ctx.destination)}ctx.resume();on=true;step=0;start=ctx.currentTime;next=start+.05;timer=setInterval(sched,40);q("[data-b=play]").textContent="pause";draw()}
+  function stop(){on=false;clearInterval(timer);q("[data-b=play]").textContent="play"}
+  function go(d){ti=(ti+d+tracks.length)%tracks.length;q("[data-t=name]").textContent=tracks[ti].name;if(on){stop();play()}}
+  q("[data-b=play]").onclick=()=>on?stop():play();q("[data-b=next]").onclick=()=>go(1);q("[data-b=prev]").onclick=()=>go(-1);
+  function draw(){const r=devicePixelRatio||1,w=viz.clientWidth,h=viz.clientHeight;viz.width=w*r;viz.height=h*r;vx.scale(r,r);const live=on&&!rm.matches;if(live)an.getByteFrequencyData(buf);
+    const n=32,bw=w/n,V=col("violet"),Y=col("yellow"),R=col("red");
+    for(let i=0;i<n;i++){const v=live?buf[i]/255:.1+.07*Math.sin(i*1.3)+.05*Math.sin(i*.5),c=Math.max(1,Math.ceil(v*h/4));for(let k=0;k<c;k++){const p=k/(h/4);vx.fillStyle=p>.75?R:p>.45?Y:V;vx.fillRect(i*bw+1,h-(k+1)*4,bw-2,3)}}
+    if(live)requestAnimationFrame(draw)}
+  rm.addEventListener("change",draw);addEventListener("resize",()=>on||draw());new MutationObserver(()=>on||draw()).observe(document.documentElement,{attributes:true,attributeFilter:["data-theme"]});draw();
+})();
+</script></body></html>

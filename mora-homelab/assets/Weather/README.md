@@ -1,0 +1,1 @@
+12 by 12 weather sprites at 8x on a transparent ground, used by `Weather`. Show them at 24, 48, 72 or 96px. Cloud, rain, snow and moon are pale: in the `paper` theme `Weather` puts them on a `night-bottom` square.

@@ -1,0 +1,186 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T02:56:50Z"
+ },
+ "title": "Mora design system",
+ "namespace": "Mora",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Badge",
+  "Skull",
+  "Dala",
+  "Photos",
+  "Textures",
+  "References"
+ ],
+ "assetGroups": {
+  "Badge": {
+   "name": "Badge",
+   "tile": "l",
+   "order": [
+    "badge.svg",
+    "badge-knockout.svg",
+    "badge-green.svg"
+   ],
+   "files": {
+    "badge.svg": {
+     "name": "badge.svg",
+     "blob": "b2284d9754fcb4d150df6990b89e9cbb",
+     "size": 66590,
+     "type": "image/svg+xml"
+    },
+    "badge-knockout.svg": {
+     "name": "badge-knockout.svg",
+     "blob": "1bbc7eaf1399f3ab155057515293985e",
+     "size": 57353,
+     "type": "image/svg+xml"
+    },
+    "badge-green.svg": {
+     "name": "badge-green.svg",
+     "blob": "896694090e5bdf32c38cda384d445631",
+     "size": 57356,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Skull": {
+   "name": "Skull",
+   "tile": "l",
+   "order": [
+    "skull-bone.svg",
+    "skull-ink.svg",
+    "skull-green.svg",
+    "skull-px.svg"
+   ],
+   "files": {
+    "skull-bone.svg": {
+     "name": "skull-bone.svg",
+     "blob": "b47ff38e14214a4fbb625927a32a7078",
+     "size": 38616,
+     "type": "image/svg+xml"
+    },
+    "skull-ink.svg": {
+     "name": "skull-ink.svg",
+     "blob": "cf507f225d9071be9da1a2a7c2af1a9e",
+     "size": 38616,
+     "type": "image/svg+xml"
+    },
+    "skull-green.svg": {
+     "name": "skull-green.svg",
+     "blob": "b475db09bdcf24e3b384291ae60f07b5",
+     "size": 38616,
+     "type": "image/svg+xml"
+    },
+    "skull-px.svg": {
+     "name": "skull-px.svg",
+     "blob": "70a877f53d8d715a320c358e7e1df1fd",
+     "size": 1462,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Dala": {
+   "name": "Dala",
+   "tile": "l",
+   "order": [
+    "dala-night.svg",
+    "dala-horse.svg"
+   ],
+   "files": {
+    "dala-night.svg": {
+     "name": "dala-night.svg",
+     "blob": "f73fed642805bf879a8f1ddd3682cc4d",
+     "size": 8174,
+     "type": "image/svg+xml"
+    },
+    "dala-horse.svg": {
+     "name": "dala-horse.svg",
+     "blob": "93d41cec1774d5b34474a6a26862f6b9",
+     "size": 4130,
+     "type": "image/svg+xml"
+    }
+   }
+  },
+  "Photos": {
+   "name": "Photos",
+   "tile": "l",
+   "order": [
+    "mask-glow-tilt.jpg",
+    "mask-glow-cap.jpg",
+    "mask-mono-point.jpg"
+   ],
+   "files": {
+    "mask-glow-tilt.jpg": {
+     "name": "mask-glow-tilt.jpg",
+     "blob": "3030af7d0e08516fc434972197a00150",
+     "size": 180791,
+     "type": "image/jpeg"
+    },
+    "mask-glow-cap.jpg": {
+     "name": "mask-glow-cap.jpg",
+     "blob": "ca5e80b5361bc6abd2d11f5d4df9bc7d",
+     "size": 199272,
+     "type": "image/jpeg"
+    },
+    "mask-mono-point.jpg": {
+     "name": "mask-mono-point.jpg",
+     "blob": "baa7654afd7a575c5fae675934e31a49",
+     "size": 200748,
+     "type": "image/jpeg"
+    }
+   }
+  },
+  "Textures": {
+   "name": "Textures",
+   "tile": "m",
+   "order": [
+    "concrete.jpg"
+   ],
+   "files": {
+    "concrete.jpg": {
+     "name": "concrete.jpg",
+     "blob": "b58c621b1cbc6f447b448c5bb1fa57d9",
+     "size": 28098,
+     "type": "image/jpeg"
+    }
+   }
+  },
+  "References": {
+   "name": "References",
+   "tile": "m",
+   "order": [
+    "poster-framtidens-elektriker.jpg",
+    "quote-hst.jpg"
+   ],
+   "files": {
+    "poster-framtidens-elektriker.jpg": {
+     "name": "poster-framtidens-elektriker.jpg",
+     "blob": "45537fef87a78384c7b3c1bd46702b90",
+     "size": 66593,
+     "type": "image/jpeg"
+    },
+    "quote-hst.jpg": {
+     "name": "quote-hst.jpg",
+     "blob": "5a7f2248413f9d1d2db7283742642cfe",
+     "size": 83726,
+     "type": "image/jpeg"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-12-29T02:56:50Z",
+  "via": "Claude Code",
+  "note": "First version, from the Mora Homelab dashboard and supplied pictures"
+ }
+}

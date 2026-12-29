@@ -1,0 +1,124 @@
+{
+ "v": 3,
+ "layout": "files",
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-29T08:08:43Z"
+ },
+ "title": "Mora Homelab",
+ "namespace": "MoraHomelab",
+ "libraries": [],
+ "sections": {},
+ "groups": [
+  "Mark",
+  "Scenes",
+  "Weather"
+ ],
+ "assetGroups": {
+  "Mark": {
+   "name": "Mark",
+   "tile": "m",
+   "order": [
+    "dala.png"
+   ],
+   "files": {
+    "dala.png": {
+     "name": "dala.png",
+     "blob": "b6504066cbab5e631836dda591a8d968",
+     "size": 1106,
+     "type": "image/png"
+    }
+   }
+  },
+  "Scenes": {
+   "name": "Scenes",
+   "tile": "l",
+   "order": [
+    "dala-night.png",
+    "siljan-aurora.png",
+    "rack-room.png",
+    "solar-morning.png"
+   ],
+   "files": {
+    "dala-night.png": {
+     "name": "dala-night.png",
+     "blob": "b0dfccd004985d4cdc2e90e25afaddd0",
+     "size": 2499,
+     "type": "image/png"
+    },
+    "siljan-aurora.png": {
+     "name": "siljan-aurora.png",
+     "blob": "9b33775824e3bf5d29c63e7d16e4f0e5",
+     "size": 2600,
+     "type": "image/png"
+    },
+    "rack-room.png": {
+     "name": "rack-room.png",
+     "blob": "17a2b2aa196871ca135b0f7bed604133",
+     "size": 1486,
+     "type": "image/png"
+    },
+    "solar-morning.png": {
+     "name": "solar-morning.png",
+     "blob": "955391559989cd8455de2b32e59ced16",
+     "size": 1428,
+     "type": "image/png"
+    }
+   }
+  },
+  "Weather": {
+   "name": "Weather",
+   "tile": "m",
+   "order": [
+    "sun.png",
+    "moon.png",
+    "cloud.png",
+    "rain.png",
+    "snow.png"
+   ],
+   "files": {
+    "sun.png": {
+     "name": "sun.png",
+     "blob": "878e5fda06eb1b305099b07f95e0eacd",
+     "size": 425,
+     "type": "image/png"
+    },
+    "moon.png": {
+     "name": "moon.png",
+     "blob": "49771e8e04c2448d8a38b5a5b13a53ec",
+     "size": 417,
+     "type": "image/png"
+    },
+    "cloud.png": {
+     "name": "cloud.png",
+     "blob": "69b84087dd973ee4b7485f2c324bedae",
+     "size": 298,
+     "type": "image/png"
+    },
+    "rain.png": {
+     "name": "rain.png",
+     "blob": "897b431c4153c12d632b3188a0d6967e",
+     "size": 362,
+     "type": "image/png"
+    },
+    "snow.png": {
+     "name": "snow.png",
+     "blob": "c291d23ff3e390270a65c71f6ea24cac",
+     "size": 373,
+     "type": "image/png"
+    }
+   }
+  }
+ },
+ "blobs": {},
+ "docs": {
+  "readme": "project/README.md",
+  "sections": []
+ },
+ "lastChange": {
+  "by": "Claude",
+  "at": "2026-12-29T08:08:43Z",
+  "via": "Claude",
+  "note": "First version, from the Mora Homelab page"
+ }
+}

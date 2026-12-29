@@ -1,0 +1,1 @@
+`dala.png` is the horse alone on a transparent ground, 26 by 21 art pixels at 10x. Use it for favicons, avatars and sign-in pages. Scale in whole steps with `image-rendering: pixelated`, and don't mirror or recolour it.

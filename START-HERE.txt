@@ -1,0 +1,11 @@
+Unzip everything first, then open mora-homelab/index.html in a browser. No server or internet needed.
+
+mora-homelab/            the five dashboards, components, pixel art, fonts, colours (tokens.css)
+mora-design-system/      the earlier system with posters and stickers
+original-homelab-page/   the first Mora Homelab page and its screenshot (fonts load from Google)
+
+Changed from the online version so it works offline: tokens.css is generated from tokens.json,
+index.html is new, previews link to local styles and images, and the dashboard tabs link to each other.
+
+Not included: skull-bone.svg, skull-ink.svg, skull-green.svg. Download them from "Mora design system"
+(Assets > Skull) into mora-design-system/assets/Skull/ and the poster and sticker previews will show them.
